@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Great Sun Buddha - 3D AR</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100vw;
+      height: 100vh;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    model-viewer {
+      width: 100%;
+      height: 100%;
+    }
+    .ar-button {
+      position: absolute;
+      bottom: 24px;
+      right: 24px;
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 24px;
+      padding: 12px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <model-viewer 
+    src="The%20Great%20Sun%20Buddha.glb" 
+    alt="The Great Sun Buddha"
+    ar 
+    ar-modes="scene-viewer webxr quick-look" 
+    camera-controls 
+    auto-rotate
+    shadow-intensity="1"
+    exposure="1.3">
+    
+    <button slot="ar-button" class="ar-button">
+      在真实空间中查看 (AR)
+    </button>
+  </model-viewer>
+
+</body>
+</html>
