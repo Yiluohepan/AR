@@ -11,8 +11,7 @@
       padding: 0;
       width: 100vw;
       height: 100vh;
-      /* 博物馆深炭灰径向渐变背景，中间略亮、四周沉稳 */
-      background: radial-gradient(circle at center, #3a3d42 0%, #18191c 100%);
+      background-color: #000000;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -33,7 +32,7 @@
       padding: 12px 20px;
       font-size: 16px;
       font-weight: bold;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      box-shadow: 0 4px 12px rgba(255,255,255,0.2);
       cursor: pointer;
     }
   </style>
@@ -48,12 +47,11 @@
     camera-controls 
     auto-rotate
     environment-image="neutral"
-    shadow-intensity="1.5"
-    shadow-softness="0.8"
-    exposure="0.65">
+    shadow-intensity="1"
+    exposure="0.5">
     
     <button slot="ar-button" class="ar-button">
-      View in AR by Lan Li
+    View in AR by Lan Li
     </button>
   </model-viewer>
 
