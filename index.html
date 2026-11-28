@@ -11,7 +11,8 @@
       padding: 0;
       width: 100vw;
       height: 100vh;
-      background-color: #f4f4f4;
+      /* 博物馆深炭灰径向渐变背景，中间略亮、四周沉稳 */
+      background: radial-gradient(circle at center, #3a3d42 0%, #18191c 100%);
       display: flex;
       justify-content: center;
       align-items: center;
@@ -19,6 +20,7 @@
     model-viewer {
       width: 100%;
       height: 100%;
+      --poster-color: transparent;
     }
     .ar-button {
       position: absolute;
@@ -31,7 +33,7 @@
       padding: 12px 20px;
       font-size: 16px;
       font-weight: bold;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
       cursor: pointer;
     }
   </style>
@@ -45,8 +47,10 @@
     ar-modes="scene-viewer webxr quick-look" 
     camera-controls 
     auto-rotate
-    shadow-intensity="1"
-    exposure="0.9">
+    environment-image="neutral"
+    shadow-intensity="1.5"
+    shadow-softness="0.8"
+    exposure="0.65">
     
     <button slot="ar-button" class="ar-button">
       View in AR by Lan Li
