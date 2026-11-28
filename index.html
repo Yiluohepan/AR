@@ -6,12 +6,11 @@
   <title>The Great Sun Buddha - 3D AR</title>
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
   <style>
-    html, body {
+    body {
       margin: 0;
       padding: 0;
-      width: 100%;
-      height: 100dvh;
-      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
       background-color: #000000;
     }
     model-viewer {
@@ -41,7 +40,7 @@
     src="The%20Great%20Sun%20Buddha.glb" 
     alt="The Great Sun Buddha"
     ar 
-    ar-modes="scene-viewer webxr quick-look" 
+    ar-modes="quick-look scene-viewer" 
     camera-controls 
     auto-rotate
     environment-image="neutral"
